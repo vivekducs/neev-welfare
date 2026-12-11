@@ -121,6 +121,10 @@ export function ContactSection({ showTitle = true }: ContactSectionProps) {
                   <span className="font-mono text-slate-700">{SITE_CONFIG.ngoDarpan}</span>
                 </div>
                 <div className="flex justify-between">
+                  <span className="font-semibold text-slate-600">CSR-1 Reg:</span>
+                  <span className="font-mono text-slate-700">{SITE_CONFIG.csr1}</span>
+                </div>
+                <div className="flex justify-between">
                   <span className="font-semibold text-slate-600">Statutory Status:</span>
                   <span className="text-emerald-700 font-bold">Section 8 Nonprofit</span>
                 </div>

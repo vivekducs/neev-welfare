@@ -11,6 +11,7 @@ export const SITE_CONFIG = {
   registration: "Registered Section 8 Non-Profit Organization",
   taxExemption: "Tax Relief under Section 80G & 12A of the Income Tax Act",
   ngoDarpan: "UP/2026/1222089",
+  csr1: "CSR00121904",
   contact: {
     address: "H. No-03, Ward No-01, Village Khajraha, Post Nauta, District Jhansi, Uttar Pradesh, India, Pin Code - 284202",
     phone: "+91 8756377826",

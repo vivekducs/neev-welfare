@@ -323,6 +323,10 @@ export function DonationSection({ showTitle = true }: DonationSectionProps) {
                   <span className="font-mono font-bold text-[#00873e]">{SITE_CONFIG.ngoDarpan}</span>
                 </div>
                 <div className="flex justify-between items-center py-1 border-b border-slate-200/60">
+                  <span className="text-slate-500">CSR-1 Registration:</span>
+                  <span className="font-mono font-bold text-[#00873e]">{SITE_CONFIG.csr1}</span>
+                </div>
+                <div className="flex justify-between items-center py-1 border-b border-slate-200/60">
                   <span className="text-slate-500">80G Approval:</span>
                   <span className="font-mono font-semibold text-slate-800">AABCN7313DF20231</span>
                 </div>

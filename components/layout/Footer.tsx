@@ -184,6 +184,9 @@ export function Footer() {
                 <p className="text-[11px] text-slate-500">
                   <strong className="text-slate-400">Darpan ID:</strong> {SITE_CONFIG.ngoDarpan}
                 </p>
+                <p className="text-[11px] text-slate-500">
+                  <strong className="text-slate-400">CSR-1 Reg:</strong> {SITE_CONFIG.csr1}
+                </p>
               </div>
             </div>
           </div>

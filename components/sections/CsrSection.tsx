@@ -31,7 +31,7 @@ export function CsrSection() {
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2 text-xs text-slate-200">
                 <div className="flex items-center gap-2">
                   <CheckCircle2 className="w-4 h-4 text-[#00873e]" />
-                  <span>MCA Form CSR-1 Approved (Reg: {SITE_CONFIG.ngoDarpan})</span>
+                  <span>MCA Form CSR-1 Approved (Reg: {SITE_CONFIG.csr1})</span>
                 </div>
                 <div className="flex items-center gap-2">
                   <CheckCircle2 className="w-4 h-4 text-[#00873e]" />
