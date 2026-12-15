@@ -199,11 +199,6 @@ export const CORE_LEADERSHIP_TEAM: TeamLead[] = [
     image: "/images/dharmendra.jpeg",
   },
   {
-    name: "Mr. Himanshu Negi",
-    role: "Lead - Communications & Branding",
-    image: "/images/himanshu.jpeg",
-  },
-  {
     name: "Mr. Sailendra Kumar",
     role: "Lead - HR & Compliance",
     image: "/images/shailendra.jpeg",
